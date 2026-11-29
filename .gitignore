@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors and macOS
+.vscode/
+.idea/
+.DS_Store
+
+# Local only: the IAEA PDF stays on my machine, not on GitHub
+references/
+
+# Generated output
+*.log
+
+# Local only: my planning notes and instructions
+phases/
+CLAUDE.md
