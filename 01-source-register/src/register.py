@@ -1,8 +1,8 @@
 """Source register: decay, leak-test status and current location.
 
-Run from the project folder:
-    .venv/bin/python src/register.py
-    .venv/bin/python src/register.py --today 2026-11-30   (fixed date, for checking)
+Run from the repo root:
+    .venv/bin/python 01-source-register/src/register.py
+    .venv/bin/python 01-source-register/src/register.py --today 2026-11-30   (fixed date)
 
 All data in data/ is SYNTHETIC.
 """
@@ -14,6 +14,7 @@ from pathlib import Path
 
 import pandas as pd
 
+# ROOT is the 01-source-register folder (one level above src/).
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_CSV = ROOT / "data" / "sources.csv"
 MOVEMENTS_CSV = ROOT / "data" / "movements.csv"

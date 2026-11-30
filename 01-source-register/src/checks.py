@@ -1,6 +1,6 @@
 """Simple checks for register.py. No pytest, just asserts.
 
-Run:  .venv/bin/python src/checks.py
+Run from the repo root:  .venv/bin/python 01-source-register/src/checks.py
 """
 
 import math

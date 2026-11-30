@@ -19,6 +19,9 @@ references/
 # Generated output
 *.log
 
+# Excel lock files (exist while a workbook is open)
+~$*
+
 # Local only: my planning notes and instructions
 phases/
 CLAUDE.md
