@@ -21,7 +21,7 @@ All the data here is made up. None of it comes from a real company.
 - [x] Folder layout and `.gitignore`
 - [x] `requirements.txt`
 - [x] README "Why" in my own words
-- [ ] First commit
+- [x] First commit
 - [ ] 01 Source register
 - [ ] 02 Exclusion zone calculator
 - [ ] 03 Stuck source procedure
